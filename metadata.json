@@ -1,0 +1,6 @@
+{
+  "name": "Kantor AI 3D",
+  "description": "Kantor virtual 3D interaktif tempat tim AI Agent berkolaborasi dan menyelesaikan tugas secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

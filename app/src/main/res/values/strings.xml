@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kantor AI 3D</string>
+    <string name="nav_office_3d">Kantor 3D</string>
+    <string name="nav_agents">Tim Agent</string>
+    <string name="nav_missions">Papan Misi</string>
+    <string name="office_subtitle">Ruang Kolaborasi Multi-Agent</string>
+    <string name="hire_agent_button">Rekrut</string>
+    <string name="mission_input_hint">Beri misi ke tim AI (mis. strategi produk baru)...</string>
+    <string name="start_meeting_action">Rapat AI</string>
+    <string name="camera_preset_iso">Isometrik</string>
+    <string name="camera_preset_meeting">Rapat</string>
+    <string name="camera_preset_top">Atas</string>
+    <string name="camera_preset_server">Server</string>
+    <string name="empty_missions_title">Belum Ada Laporan Misi</string>
+    <string name="empty_missions_desc">Ketik perintah misi di Kantor 3D agar seluruh AI Agent berkumpul di ruang rapat dan menyusun laporan.</string>
+</resources>
